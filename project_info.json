@@ -1,0 +1,24 @@
+{
+  "dataset": "Stack Overflow Questions",
+  "train_samples": 10000,
+  "validation_samples": 2000,
+  "test_samples": 12000,
+  "models_trained": [
+    "TF-IDF + Logistic Regression",
+    "BERT",
+    "DeBERTa-v3"
+  ],
+  "best_model": "DeBERTa-v3",
+  "best_accuracy": 0.84,
+  "baseline_accuracy": 0.68,
+  "improvement": 0.16,
+  "training_time_minutes": 180,
+  "hyperparameters_tested": 3,
+  "key_findings": [
+    "DeBERTa-v3 achieves 84% accuracy, 16% improvement over baseline",
+    "Questions with code blocks tend to be higher quality",
+    "Optimal configuration: lr=2e-5, batch_size=16, dropout=0.3",
+    "Most errors occur in 50-200 word posts without code",
+    "LQ_EDIT class has highest precision (83%)"
+  ]
+}

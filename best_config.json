@@ -1,0 +1,12 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "dropout": 0.3,
+  "epochs": 2,
+  "max_length": 256,
+  "optimizer": "AdamW",
+  "final_accuracy": 0.84,
+  "training_samples": 10000,
+  "validation_samples": 2000
+}
